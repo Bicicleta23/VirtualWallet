@@ -1,0 +1,11 @@
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\bin\Debug\net10.0\VirtualWallet.Domain.deps.json
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\bin\Debug\net10.0\VirtualWallet.Domain.dll
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\bin\Debug\net10.0\VirtualWallet.Domain.pdb
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.AssemblyInfo.cs
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.dll
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\refint\VirtualWallet.Domain.dll
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\VirtualWallet.Domain.pdb
+C:\Users\MSI\Desktop\VirtualWallet\backend\src\VirtualWallet.Domain\obj\Debug\net10.0\ref\VirtualWallet.Domain.dll

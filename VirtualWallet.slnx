@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/VirtualWallet.API/VirtualWallet.API.csproj" />
+    <Project Path="backend/src/VirtualWallet.Application/VirtualWallet.Application.csproj" />
+    <Project Path="backend/src/VirtualWallet.Domain/VirtualWallet.Domain.csproj" />
+    <Project Path="backend/src/VirtualWallet.Infrastructure/VirtualWallet.Infrastructure.csproj" />
+  </Folder>
+</Solution>
