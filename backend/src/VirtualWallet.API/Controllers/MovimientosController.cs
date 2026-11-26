@@ -5,6 +5,7 @@ using VirtualWallet.Domain.Entities;
 
 namespace VirtualWallet.API.Controllers;
 
+[NonController]
 [ApiController]
 [Route("api/movimientos")]
 public class MovimientosController : ControllerBase

@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3f5fb;
+  color: #19213b;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.wallet {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: #6246ea;
+  color: white;
+  font-weight: 800;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+.encabezado p {
+  margin-top: 5px;
+  color: #68718a;
+}
+
+.tarjeta-saldo {
+  padding: 32px;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #6246ea, #34218a);
+  color: white;
+  box-shadow: 0 15px 35px #34218a20;
+}
+
+.tarjeta-saldo h2 {
+  margin: 16px 0;
+  font-size: clamp(36px, 7vw, 58px);
+}
+
+.tarjeta-saldo span {
+  opacity: 0.8;
+}
+
+button {
+  margin-top: 24px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 12px;
+  background: #6246ea;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.error {
+  margin-top: 20px;
+  color: #b42318;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.acciones button {
+  flex: 1;
+  margin: 0;
+  background: #e5e0fb;
+  color: #34218a;
+}
+
+.acciones button.activo {
+  background: #6246ea;
+  color: white;
+}
+
+.panel {
+  margin-top: 20px;
+  padding: 24px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 5px 20px #19213b0a;
+}
+
+.panel h2 {
+  font-size: 21px;
+}
+
+form {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d8dbea;
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+  color: #19213b;
+}
+
+form button {
+  margin: 0;
+}
+
+.exito {
+  margin-top: 16px;
+  color: #167347;
+}
+
+.titulo-historial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.titulo-historial button {
+  margin: 0;
+}
+
+.movimiento {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #edf0f5;
+  overflow-wrap: anywhere;
+}
+
+.movimiento p,
+.movimiento small {
+  color: #68718a;
+  font-size: 13px;
+}
+
+.movimiento p {
+  margin: 5px 0;
+}
+
+.entrada { color: #167347; }
+.salida { color: #b42318; }
+
+.wallet {
+  text-align: left;
+}
+
+.encabezado h1,
+.panel h2 {
+  color: #19213b;
+}
+
+.encabezado h1 {
+  font-size: clamp(24px, 5vw, 32px);
+}
+
+.tarjeta-saldo h2 {
+  color: #ffffff;
+}
+
+.movimiento > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.movimiento > strong {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d8dbea;
+  border-radius: 10px;
+  background: white;
+  color: #19213b;
+  font: inherit;
+}
+
+select:focus {
+  outline: 2px solid #6246ea;
+  outline-offset: 2px;
+}

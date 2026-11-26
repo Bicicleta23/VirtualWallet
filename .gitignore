@@ -1,0 +1,14 @@
+
+# Archivos generados
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+.vs/
+
+# Configuración local
+.env
+.env.*
+!.env.example
+**/appsettings*.json
+!**/appsettings.Example.json

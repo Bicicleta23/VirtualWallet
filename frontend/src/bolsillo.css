@@ -1,0 +1,5 @@
+.bolsillo-cabecera { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:20px; }
+.bolsillo-cabecera p { color:#68718a; margin:6px 0 0; }
+.bolsillo-saldo { font-size:clamp(1.5rem,5vw,2rem); color:#6246ea; overflow-wrap:anywhere; }
+.bolsillo-acciones { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+.bolsillo-acciones button[aria-pressed="true"] { background:#6246ea; color:white; border-color:#6246ea; }

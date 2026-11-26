@@ -22,6 +22,24 @@ namespace VirtualWallet.Infrastructure.Persistence.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
+            modelBuilder.Entity("VirtualWallet.Domain.Entities.Cuenta", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime>("FechaCreacion")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Cuentas");
+                });
+
             modelBuilder.Entity("VirtualWallet.Domain.Entities.Movimiento", b =>
                 {
                     b.Property<Guid>("Id")
@@ -32,6 +50,9 @@ namespace VirtualWallet.Infrastructure.Persistence.Migrations
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("character varying(100)");
+
+                    b.Property<Guid?>("CuentaId")
+                        .HasColumnType("uuid");
 
                     b.Property<string>("Descripcion")
                         .IsRequired()
@@ -52,7 +73,18 @@ namespace VirtualWallet.Infrastructure.Persistence.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("CuentaId");
+
                     b.ToTable("Movimientos");
+                });
+
+            modelBuilder.Entity("VirtualWallet.Domain.Entities.Movimiento", b =>
+                {
+                    b.HasOne("VirtualWallet.Domain.Entities.Cuenta", "Cuenta")
+                        .WithMany()
+                        .HasForeignKey("CuentaId");
+
+                    b.Navigation("Cuenta");
                 });
 #pragma warning restore 612, 618
         }

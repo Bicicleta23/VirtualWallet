@@ -14,6 +14,8 @@ public class VirtualWalletDbContext : DbContext
 
     public DbSet<Movimiento> Movimientos => Set<Movimiento>();
 
+    public DbSet<Cuenta> Cuentas => Set<Cuenta>();
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);

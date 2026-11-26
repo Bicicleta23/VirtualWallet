@@ -19,7 +19,8 @@ builder.Services.AddDbContext<VirtualWalletDbContext>(options =>
 // Servicios de Arquitectura Limpia
 builder.Services.AddScoped<IMovimientoRepository, MovimientoRepository>();
 builder.Services.AddScoped<IMovimientoService, MovimientoService>();
-
+builder.Services.AddScoped<ICuentaRepository, CuentaRepository>();
+builder.Services.AddScoped<ICuentaService, CuentaService>();
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
